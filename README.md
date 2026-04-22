@@ -33,7 +33,7 @@ User preferences → pattern/rule matching → recommendations
 Run the Python file:
 
 ```bash
-python recommender.py
+simple_recommender.py
 ```
 
 ## Author
